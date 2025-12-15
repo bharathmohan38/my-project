@@ -1,0 +1,31 @@
+body{
+ background:#f1f3f6;
+ font-family:Arial;
+}
+
+.card{
+ border:none;
+ transition:0.2s;
+}
+
+.card:hover{
+ transform:translateY(-5px);
+ box-shadow:0 6px 15px rgba(0,0,0,.15);
+}
+
+.card img{
+ height:170px;
+ object-fit:contain;
+ padding:10px;
+}
+
+.price{
+ font-weight:bold;
+}
+
+.cart-item,.wish-item{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-bottom:10px;
+}
